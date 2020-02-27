@@ -16,7 +16,10 @@ Building options:
 * 	Dockerfile - build the containers of the project.
 * 	docker-compose.yml run the orchestration
 * 	k8s – build 
-* 	Jenkinsfile.groovy: test the project by testing the score from the flask webserver (MainScores.py) /test/e2e.py will be used to test the webserver
+will be used to test the webserver
 * 	Kubernetes folder – contains all the yamel files to build the project with kubernetes orchestration.
 * 	kubernetes/helm folder – easy build of the project in kubernetes with helm Package Manager.
+
+CI:
+* 	Jenkinsfile.groovy: test the project by testing the score from the flask webserver (MainScores.py) /test/e2e.py 
 
