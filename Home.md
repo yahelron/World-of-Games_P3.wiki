@@ -22,7 +22,7 @@ will be used to test the webserver
 * 	[Helm](https://helm.sh/) (kubernetes/helm folder) – easy build of the project in kubernetes with helm Package Manager.
 *	[Terraform](https://www.terraform.io/)folder -  terraform script will install &  configure an AWS instance, docker & docker-compose and run the project.
 
-[CI](https://en.wikipedia.org/wiki/Continuous_integration) Components:
-e2e_guest.py (located in test folder) – based on [selenium](https://www.selenium.dev/), confirm the flow of the guest app, flask webservers and the database.
-e2e_memory.py (located in test folder)  - based on [selenium](https://www.selenium.dev/), confirm the flow of the memory app, flask webserver and the database.
+# [CI](https://en.wikipedia.org/wiki/Continuous_integration) Components:
+* e2e_guest.py (located in test folder) – based on [selenium](https://www.selenium.dev/), confirm the flow of the guest app, flask webservers and the database.
+* e2e_memory.py (located in test folder)  - based on [selenium](https://www.selenium.dev/), confirm the flow of the memory app, flask webserver and the database.
 [Jenkinsfile](https://jenkins.io/) – based on Jenkins, deploy the project using docker-compose, run the tests files and confirm flow and integrity.
