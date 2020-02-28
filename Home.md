@@ -20,6 +20,7 @@ Building options:
 will be used to test the webserver
 * 	Kubernetes folder – contains all the yamel files to build the project with kubernetes orchestration.
 * 	kubernetes/helm folder – easy build of the project in kubernetes with helm Package Manager.
+*	Terraform folder-  terraform script will install &  configure an AWS instance, docker & docker-compose and run the project.
 
 CI:
 * 	Jenkinsfile.groovy: test the project by testing the score from the flask webserver (MainScores.py) /test/e2e.py 
