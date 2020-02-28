@@ -26,3 +26,6 @@ will be used to test the webserver
 * e2e_guest.py (located in test folder) – based on [selenium](https://www.selenium.dev/), confirm the flow of the guest app, flask webservers and the database.
 * e2e_memory.py (located in test folder)  - based on [selenium](https://www.selenium.dev/), confirm the flow of the memory app, flask webserver and the database.
 * [Jenkinsfile](https://jenkins.io/) – based on Jenkins, deploy the project using docker-compose, run the tests files and confirm flow and integrity.
+
+
+![](https://raw.githubusercontent.com/yahelron/World-of-Games_P3/master/WOG_P3-Architecture1.png)
