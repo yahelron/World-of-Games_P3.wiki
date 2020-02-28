@@ -14,8 +14,8 @@ After every win, points will be added to a MySQL database. 1 point per difficult
 * 	GuessGame.py – contains the guest game. run in a separate flask webserver. returns result via REST API.
 * 	Score.py – connect to the Database and manage the scores.
 Building options:
-* 	[Docker](https://www.docker.com/resources/what-container) - build the containers of the project.
-* 	[Docker-Compose](https://docs.docker.com/compose/) run the orchestration
+* 	[Dockerfile](https://www.docker.com/resources/what-container) - build the containers of the project.
+* 	[docker-compose.yml](https://docs.docker.com/compose/) run the orchestration
 * 	k8s – build 
 will be used to test the webserver
 * 	[Kubernetes](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/) folder – contains all the yamel files to build the project with kubernetes orchestration.
